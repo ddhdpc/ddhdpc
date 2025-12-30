@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    
+    <!-- Tên hiển thị trên Tab Trình duyệt -->
+    <title>Sushi Tei Hải Phòng</title>
+    
+    <meta name="description" content="Tinh hoa ẩm thực Nhật Bản tại AEON Mall Lê Chân. Không gian Zen tĩnh tại và hương vị thượng hạng." />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="mobile-web-app-capable" content="yes" />
+
+    <!-- Open Graph / Facebook / Zalo: Cấu hình hiển thị khi chia sẻ link -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sushitei.com.vn/" />
+    <meta property="og:title" content="Sushi Tei Hải Phòng" />
+    <meta property="og:description" content="Khám phá không gian Kyoto Arashiyama giữa lòng Hải Phòng. Đặt bàn ngay!" />
+    <meta property="og:image" content="https://scontent.fhph1-2.fna.fbcdn.net/v/t39.30808-6/488246796_986337913711593_3378428843918859865_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=f727a1&_nc_eui2=AeEWk_gBdFbgWcImdev0vTiXc54KmLR4QPFzngqYtHhA8YiEaI1jOAt6ti1ivduiyXbOu84j6rq-0PbhbvodVi4n&_nc_ohc=Fhhlcs1ZA7gQ7kNvwGh7oGv&_nc_oc=AdkgqLbOZWkurshuxkHMIvO7cck9a8LEFhD0zyVBMbcimZR5NYU_pqFSrZ_nTGJb6KE&_nc_zt=23&_nc_ht=scontent.fhph1-2.fna&_nc_gid=eF560eZD9jkpx_Yo67q4eA&oh=00_AfnxamaVodT5CswyEzmsb45XezeZtdGo-uinKMgr8U7yIw&oe=695822D9" />
+    <meta property="og:site_name" content="Sushi Tei Hải Phòng" />
+
+    <!-- PWA / Mobile Web App Meta Tags -->
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0F4C3A">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Sushi Tei HP">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS (CDN Version) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'jade': {
+                50: '#f0fdf4',
+                100: '#dcfce7',
+                800: '#065f46',
+                900: '#0F4C3A',
+                950: '#022c22',
+              },
+              'gold': {
+                400: '#D4AF37',
+                500: '#C5A028',
+                600: '#B08D55',
+              }
+            },
+            fontFamily: {
+              serif: ['"Playfair Display"', 'serif'],
+              sans: ['"Lato"', 'sans-serif'],
+            },
+            animation: {
+              'fade-in-up': 'fadeInUp 0.5s ease-out forwards',
+              'fade-in-down': 'fadeInDown 0.3s ease-out forwards',
+              'fade-in': 'fadeIn 0.3s ease-out forwards',
+            },
+            keyframes: {
+              fadeInUp: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              fadeInDown: {
+                '0%': { opacity: '0', transform: 'translateY(-20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+
+    <style>
+      html { scroll-behavior: smooth; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "vite": "https://esm.sh/vite@^7.3.0",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.2"
+  }
+}
+</script>
+</head>
+  <body class="bg-stone-50 text-stone-800 antialiased selection:bg-jade-900 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

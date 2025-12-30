@@ -1,0 +1,22 @@
+{
+  "short_name": "Sushi Tei HP",
+  "name": "Sushi Tei Hải Phòng",
+  "icons": [
+    {
+      "src": "https://theme.hstatic.net/1000303434/1000685893/14/logo.png?v=814",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://theme.hstatic.net/1000303434/1000685893/14/logo.png?v=814",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0F4C3A",
+  "display": "standalone",
+  "scope": "/",
+  "theme_color": "#0F4C3A",
+  "orientation": "portrait"
+}
